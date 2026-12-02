@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An undergraduate computing student's notes on networks and distributed computing.">
+  <title>Computing Notes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <a href="#about" class="brand">Computing Notes</a>
+    <nav aria-label="Page sections">
+      <a href="#interests">Interests</a>
+      <a href="#project">Project</a>
+    </nav>
+  </header>
+  <main id="about">
+    <section class="intro" aria-labelledby="intro-title">
+      <p class="label">Student portfolio</p>
+      <h1>Networks and<br>distributed computing.</h1>
+      <p class="lede">I’m an undergraduate learning how computers exchange data and how software divides work across machines.</p>
+    </section>
+    <section id="interests" class="section" aria-labelledby="interests-title">
+      <h2 id="interests-title">What I’m studying</h2>
+      <dl>
+        <div><dt>Network protocols</dt><dd>How applications use DNS, TCP, UDP and HTTP, and what packet captures reveal about a connection.</dd></div>
+        <div><dt>Distributed data processing</dt><dd>How MapReduce and Spark split input, group related records and combine partial results.</dd></div>
+      </dl>
+    </section>
+    <section id="project" class="section project" aria-labelledby="project-title">
+      <p class="label">Course project</p>
+      <h2 id="project-title">Comparing TCP and UDP video streaming</h2>
+      <p>I used the same short video with both protocols. The receiver handled TCP as a byte stream and reassembled UDP datagrams into complete frames. Capturing the traffic helped me connect what the programs recorded to what the network protocols were doing.</p>
+    </section>
+  </main>
+  <footer>Course notes · CSI205TC</footer>
+</body>
+</html>
