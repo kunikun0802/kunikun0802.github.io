@@ -4,22 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="An undergraduate computing student's notes on networks and distributed computing.">
-  <title>Computing Notes</title>
+  <title>kunikun0802 · Computing Portfolio</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="top">
-    <a href="#about" class="brand">Computing Notes</a>
+    <a href="#about" class="brand">kunikun0802</a>
     <nav aria-label="Page sections">
       <a href="#interests">Interests</a>
-      <a href="#project">Project</a>
+      <a href="#project">Projects</a>
+      <a href="https://github.com/kunikun0802">GitHub</a>
     </nav>
   </header>
   <main id="about">
     <section class="intro" aria-labelledby="intro-title">
       <p class="label">Student portfolio</p>
-      <h1>Networks and<br>distributed computing.</h1>
-      <p class="lede">I’m an undergraduate learning how computers exchange data and how software divides work across machines.</p>
+      <h1 id="intro-title">Networks and<br>distributed computing.</h1>
+      <p class="lede">I’m a Year 3 undergraduate at Xi’an Jiaotong-Liverpool University (XJTLU). My coursework focuses on how computers exchange data and how software divides work across machines.</p>
     </section>
     <section id="interests" class="section" aria-labelledby="interests-title">
       <h2 id="interests-title">What I’m studying</h2>
@@ -29,9 +30,13 @@
       </dl>
     </section>
     <section id="project" class="section project" aria-labelledby="project-title">
-      <p class="label">Course project</p>
+      <p class="label">Course projects</p>
       <h2 id="project-title">Comparing TCP and UDP video streaming</h2>
       <p>I used the same short video with both protocols. The receiver handled TCP as a byte stream and reassembled UDP datagrams into complete frames. Capturing the traffic helped me connect what the programs recorded to what the network protocols were doing.</p>
+    </section>
+    <section class="section project" aria-labelledby="word-count-title">
+      <h2 id="word-count-title">Word counting with Hadoop and Spark</h2>
+      <p>I implemented the same word count with Hadoop MapReduce and Apache Spark. I checked that both produced identical counts on English texts, then compared their run times and how they split the work.</p>
     </section>
   </main>
   <footer>Course notes · CSI205TC</footer>
